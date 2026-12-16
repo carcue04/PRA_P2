@@ -3,6 +3,7 @@
 
 int main() {
     std::cout << "Creating BSTreeDict<int> dict ..." << std::endl;
+    std::cout << "PREUBAAA VIM"<< std::endl;
     BSTreeDict<int> dict = BSTreeDict<int>();
     std::cout << std::endl;
 
@@ -50,4 +51,5 @@ int main() {
         std::cout << "dict.remove('c') => OK! throwed std::runtime_error: " << e.what() << std::endl;
     }
     return 0;
+  
 }
